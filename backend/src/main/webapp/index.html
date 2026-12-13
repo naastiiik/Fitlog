@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLog — Трекер тренировок</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="js/app.js" defer></script>
+</head>
+<body>
+<div class="app">
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">🏋️ FitLog</h1>
+            <div class="header__user">
+                <span class="header__greeting" id="greeting">Привет, Гость!</span>
+                <button class="btn btn--icon" id="theme-toggle" title="Сменить тему">
+                    🌙
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+
+        <section class="user-section">
+            <div class="user-form">
+                <label class="user-form__label" for="user-name">Как тебя зовут?</label>
+                <div class="user-form__row">
+                    <input
+                            type="text"
+                            id="user-name"
+                            class="input"
+                            placeholder="Введи своё имя"
+                            maxlength="30"
+                    >
+                    <button class="btn btn--primary" id="save-name-btn">Сохранить</button>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="stats-section">
+            <h2 class="section-title">📊 Статистика</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-card__value" id="total-workouts">0</div>
+                    <div class="stat-card__label">Всего тренировок</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card__value" id="week-workouts">0</div>
+                    <div class="stat-card__label">За эту неделю</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card__value" id="streak-days">0 🔥</div>
+                    <div class="stat-card__label">Текущая серия</div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="advice-section">
+            <h2 class="section-title">💡 Мотивация дня</h2>
+            <div class="advice-card">
+                <p class="advice-card__text" id="advice-text">
+                    Нажми кнопку, чтобы получить совет дня!
+                </p>
+                <button class="btn btn--accent" id="get-advice-btn">
+                    Получить совет ✨
+                </button>
+            </div>
+        </section>
+
+
+        <section class="add-section">
+            <h2 class="section-title">➕ Новая тренировка</h2>
+            <form class="workout-form" id="workout-form">
+                <div class="workout-form__row">
+                    <input
+                            type="text"
+                            id="workout-title"
+                            class="input"
+                            placeholder="Например: Бег 5 км"
+                            required
+                            maxlength="100"
+                    >
+                    <button type="submit" class="btn btn--primary">
+                        Добавить
+                    </button>
+                </div>
+            </form>
+        </section>
+
+
+        <section class="search-section">
+            <input
+                    type="text"
+                    id="search-input"
+                    class="input input--search"
+                    placeholder="🔍 Поиск по тренировкам..."
+            >
+        </section>
+
+
+        <section class="workouts-section">
+            <h2 class="section-title">📝 Мои тренировки</h2>
+            <div class="workouts-list" id="workouts-list">
+                <p class="empty-state">Пока нет тренировок. Добавь первую!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>FitLog © 2026 — Сделано с 💪</p>
+    </footer>
+</div>
+</body>
+</html>
